@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git branch*)",
+      "Bash(git fetch*)",
+      "Bash(git checkout*)",
+      "Bash(python -m pytest*)",
+      "Bash(python main.py*)",
+      "Bash(pip install*)",
+      "Bash(pip list*)",
+      "Bash(ls*)",
+      "Bash(find . -name*)",
+      "Bash(cat tradingagents/*)",
+      "Bash(python -c*)",
+      "Bash(python -m tradingagents*)"
+    ]
+  }
+}
